@@ -1,5 +1,12 @@
 # Google Sans Flex Changelog
 
+## Version 6.000 (2026-12-4)
+
+### New
+
+- Addition of the spacing axis
+
+
 ## Version 5.000 (2026-10-09)
 
 ### New
